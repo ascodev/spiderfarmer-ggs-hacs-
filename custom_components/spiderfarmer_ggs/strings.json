@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Add Spider Farmer GGS controller **{name}** ({address})?",
+        "title": "Spider Farmer GGS"
+      },
+      "user": {
+        "title": "Spider Farmer GGS",
+        "data": {
+          "address": "Device"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to device"
+    },
+    "abort": {
+      "already_configured": "Device is already configured",
+      "no_devices_found": "No Spider Farmer GGS devices found nearby"
+    }
+  }
+}
